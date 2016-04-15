@@ -2,3 +2,6 @@ Welcome to the IPSSI-intranet wiki!
 
 Lancement du serveur : 
 php artisan serve --host=0.0.0.0 --port=8080
+
+Générer une clé :
+php artisan key:generate
