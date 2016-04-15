@@ -5,3 +5,6 @@ php artisan serve --host=0.0.0.0 --port=8080
 
 Générer une clé :
 php artisan key:generate
+
+Lien pour le recaptcha
+https://github.com/greggilbert/recaptcha
