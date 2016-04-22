@@ -11,3 +11,6 @@ https://github.com/greggilbert/recaptcha
 
 Paramétrage gmail :
 https://www.google.com/settings/security/lesssecureapps
+
+Lancer la migration :
+php artisan migrate
