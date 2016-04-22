@@ -8,3 +8,6 @@ php artisan key:generate
 
 Lien pour le recaptcha
 https://github.com/greggilbert/recaptcha
+
+Paramétrage gmail :
+https://www.google.com/settings/security/lesssecureapps
