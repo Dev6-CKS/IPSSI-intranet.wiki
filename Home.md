@@ -14,3 +14,5 @@ https://www.google.com/settings/security/lesssecureapps
 
 Lancer la migration :
 php artisan migrate
+
+php -i|grep PDO
